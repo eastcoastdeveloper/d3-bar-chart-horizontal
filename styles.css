@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: white;
+  padding: 30px;
+}
+
+.bar {
+  fill: steelblue;
+}
+
+.bar:hover {
+  fill: darkorange;
+}
+
+.label {
+  font-size: 12px;
+  fill: #333;
+}
+
+.axis {
+  font-size: 12px;
+}
